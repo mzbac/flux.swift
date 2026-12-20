@@ -194,3 +194,5 @@ I’d like to thank the following projects for inspiring and guiding the develop
 ## License
 
 This project is licensed under the GNU General Public License v3.0. See the [LICENSE](LICENSE) file for details.
+
+Original, independently reusable code and documentation by Anchen Li are also available under [MITNC-1.0](LICENSE-MITNC). This alternative does not cover third-party material or impose any additional restrictions on the GPLv3 project. The combined project remains under GPLv3.
